@@ -1,40 +1,13 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "vite",
-  "buildCommand": "npx vite build",
-  "outputDirectory": "dist/client",
-  "rewrites": [
-    {
-      "source": "/about",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/our-story",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/fieldwork",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/our-approach",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/growth",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/grounded-scale",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/people",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/people-and-partners",
-      "destination": "/index.html"
-    }
+  "$schema":"https://openapi.vercel.sh/vercel.json",
+  "framework":"vite",
+  "buildCommand":"node seo/build.mjs",
+  "outputDirectory":"dist/client",
+  "cleanUrls":true,
+  "trailingSlash":false,
+  "redirects":[
+    {"source":"/our-story","destination":"/about","permanent":true},
+    {"source":"/grounded-scale","destination":"/growth","permanent":true},
+    {"source":"/people-and-partners","destination":"/people","permanent":true}
   ]
 }
