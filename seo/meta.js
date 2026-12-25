@@ -1,6 +1,6 @@
 const base='https://www.origincarbon.in'
 const pages={
- '/':['Origin Carbon | Carbon Dioxide Removal in North Bengal','Origin Carbon is an Indian climate-tech startup focused on carbon dioxide removal through biochar, connecting agricultural residues, soil health and long-term carbon storage.'],
+ '/':['Origin Carbon | Cultivate Value','Origin Carbon is an Indian climate-tech startup focused on carbon dioxide removal through biochar, connecting agricultural residues, soil health and long-term carbon storage.'],
  '/about':['About Origin Carbon | Our beginnings in Siliguri','Learn how Origin Carbon began in Siliguri and why the farms of the Eastern Himalayan foothills shaped our plans for a biochar trial.'],
  '/fieldwork':['Fieldwork in the Terai | Origin Carbon','Farmers in the Terai explain how they use straw after harvest and which rice husks, maize stalks and other residues a farm might spare.'],
  '/our-approach':['Our proposed biochar pilot | Origin Carbon','Follow the proposed journey from surplus crop residues through a Kon-Tiki kiln to soil trials, batch tracking and independent review.'],
