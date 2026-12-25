@@ -1,0 +1,8 @@
+node_modules
+dist
+.vite
+.sites-runtime
+*.log
+.env*
+*.sqlite*
+.dev*
